@@ -1,0 +1,17 @@
+{
+ "name": "fus4_autoalign_v2",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.859,
+ "chance": 0.0002,
+ "first10_loss": 2.26643,
+ "last10_loss": 0.69489,
+ "gpu_h": 0.122,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 17:59",
+ "notes": "AutoAlignV2 (Chen et al. 2022): every bird's-eye-view cell samples the image at learned offsets around its projection (cross-domain deformable attention); class AP [0.954, 0.82, 0.803]; with the image of another frame 0.1700; 10000 steps, batch 8; LiDAR only, same steps 0.8346 [0.937, 0.813, 0.754] (information, not part of the verdict); peak VRAM 2.4 GiB; seed 777"
+}
